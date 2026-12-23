@@ -1,0 +1,9 @@
+.nuxt/
+.output/
+.nitro/
+.cache/
+.vitest/
+.data/
+dist/
+node_modules/
+package-lock.json
